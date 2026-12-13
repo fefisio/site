@@ -38,6 +38,8 @@
   marcar('.sobre-texto > *', 'esq');
   marcar('.trat', 'zoom');
   marcar('.tratamentos .aviso');
+  marcar('.mosaico .foto', 'zoom');
+  marcar('.lyaia');
   marcar('.hc-intro > *', 'esq');
   marcar('.hc-lista li');
   marcar('.processo li');
@@ -54,7 +56,7 @@
   } else alvos.forEach(function (el) { el.classList.add('in'); });
 
   // Navegação lateral
-  var secoes = [['inicio-hero', 'Início'], ['sobre', 'A Dra. Fernanda'], ['tratamentos', 'Tratamentos'], ['home-care', 'Home Care'], ['atendimento', 'Como funciona'], ['contato', 'Contato']];
+  var secoes = [['inicio-hero', 'Início'], ['sobre', 'A Dra. Fernanda'], ['tratamentos', 'Tratamentos'], ['galeria', 'Detalhes'], ['home-care', 'Home Care'], ['atendimento', 'Como funciona'], ['contato', 'Contato']];
   var trilha = document.createElement('nav'); trilha.className = 'trilha'; trilha.setAttribute('aria-label', 'Navegação por seções');
   secoes.forEach(function (s) {
     var a = document.createElement('a'); a.href = '#' + s[0]; a.innerHTML = '<i></i><span>' + s[1] + '</span>'; a.setAttribute('aria-label', s[1]);
